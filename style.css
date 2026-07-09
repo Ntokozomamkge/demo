@@ -1,0 +1,51 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "poppins, sans-serif";
+}
+body{
+    background-image:image-set("Electric-Shovel0008-2-3000-scaled.avif");
+    
+                 background-size: cover;
+    background-repeat: no-repeat;
+}
+header{
+    
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: none;
+    color: white;
+    display: inline-flex;
+    font-family:  Helvetica, sans-serif;
+    font-size: 30px;
+    align-items: center;
+    z-index: 2;
+}
+.logo{
+    width:100em ;
+    height:100px ;
+    color: black;
+    text-align: none;
+    font-weight: 600;
+    border-radius: 50px;
+    padding: 10px 15px;
+    display: inline-flex;
+    background-color: none;
+
+}
+.logo img{
+   width:60px ;
+    height:59px ; 
+     border-radius: 75px;
+}
+.myspan{
+    text-align: center;
+
+    margin: 10px 50px;
+    width: 5000em;
+   
+    
+
+}
